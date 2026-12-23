@@ -118,6 +118,8 @@ test("text with invented numbers, too many words or advice is rejected", async (
   await assert.rejects(pulseWith({ observation: "Complaints rose 73%." }), /number that isn't/);
   await assert.rejects(pulseWith({ observation: "word ".repeat(260) }), /250 or fewer/);
   await assert.rejects(pulseWith({ actions: ["One"] }), /exactly 3/);
+  const falling = { ...insights, themes: insights.themes.map((t) => ({ ...t, last4Weeks: 1, previous4Weeks: 5 })) };
+  await assert.rejects(writePulse(falling, async () => ({ ...goodPulse, observation: "App crashes are trending negatively." })), /rising/);
   const bulletsWith = (bullet) => writeExplainer(insights.fee, async () => ({ bullets: [...goodBullets.bullets, bullet] }));
   await assert.rejects(bulletsWith("Banks charge 2.7%."), /official facts/);
   await assert.rejects(bulletsWith("You should use another bank."), /neutral/);

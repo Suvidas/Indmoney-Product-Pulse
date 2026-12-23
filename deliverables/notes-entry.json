@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "top_themes": [
+    "App Crashes and Server Errors (69 reviews)",
+    "Confusing UI and Recent Updates (47 reviews)",
+    "Unresponsive Customer Support (28 reviews)"
+  ],
+  "weekly_pulse": "# INDmoney weekly product pulse: 21 Dec 2026\n\n339 public reviews, 30 Sept 2026 to 21 Dec 2026. Average rating 3.\n\n## Top themes\n\n1. **App Crashes and Server Errors** (69 reviews): Users experienced frequent app crashes and server errors during critical trading times.\n2. **Confusing UI and Recent Updates** (47 reviews): Recent updates made the user interface cluttered and difficult to navigate for portfolios.\n3. **Unresponsive Customer Support** (28 reviews): Customers expressed extreme frustration with unhelpful automated support and closed tickets.\n\n## What users say\n\n- \"for past two days this app is showing server problem\" (1★, Google Play)\n- \"The UI is too complex. lot of features are deeply nested\" (1★, Google Play)\n- \"Bed customer care service untrained customer support no any have customer care help line number\" (4★, Google Play)\n\n## Key observation\n\nApp crashes, confusing UI, and unresponsive support are driving down ratings. Additionally, exactly 3 reviews mention unexpected high forex conversion rates and bank charges for US stocks.\n\n## Action ideas\n\n1. Investigate and resolve server errors and app crashes during live market hours.\n2. Redesign the cluttered interface to make key portfolio features easier to find.\n3. Transparently disclose US stock currency conversion and withdrawal fees to prevent surprise losses.\n",
+  "identified_fee_issue": "US stocks: currency conversion and withdrawal cost: Users were surprised by high forex conversion rates and intermediary bank charges during US stock fund transfers and withdrawals, leading to unexpected losses. (3 reviews)",
+  "explanation_bullets": [
+    "INDmoney charges zero fees for withdrawing funds from your US Stocks account, but the intermediary bank may charge a fee.",
+    "Forex conversion charges are 0.5% to 1.2% and charged by your bank.",
+    "Forex markup is the cost of converting currency, charged by your bank, while brokerage is charged by the platform.",
+    "The conversion cost can hit you twice: once when you send money and once when you bring it back.",
+    "Before withdrawal confirmation, the app shows a summary with the withdrawal amount, applicable fees, and estimated amount.",
+    "The final amount you receive depends on the USD to INR conversion rate at the time of the transaction."
+  ],
+  "source_links": [
+    "https://www.indmoney.com/learn/us-stocks/inr-to-usd-conversion-and-forex-markup",
+    "https://www.indmoney.com/blog/us-stocks/how-to-withdraw-money-from-us-stocks-account"
+  ],
+  "last_checked": "23 December 2026"
+}

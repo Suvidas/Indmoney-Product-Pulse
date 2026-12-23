@@ -38,7 +38,7 @@ The MCP server has no web address of its own, so the tools can't be reached with
 
 **The cost of converting and withdrawing US stocks money.** INDmoney charges $0 for withdrawals, but the bank adds a currency conversion charge. Some reviewers see this as a hidden charge.
 
-Only 4 of the 339 reviews describe this directly, so it is a clear point of confusion but not a large trend.
+In the saved run, 3 of the 339 reviews describe this directly, and a fourth asks for the charge to be shown before a withdrawal. It is a clear point of confusion, but not a large trend.
 
 ## How to run
 
