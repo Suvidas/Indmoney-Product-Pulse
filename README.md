@@ -6,6 +6,31 @@ This is a student project for the NextLeap PM Fellowship, for the same product a
 
 **Live prototype:** https://indmoney-product-pulse.vercel.app
 
+## Deliverables
+
+All of these come from one real run on 23 December 2026, approved by the owner.
+
+| Deliverable | Where |
+|---|---|
+| Working prototype | https://indmoney-product-pulse.vercel.app |
+| Weekly product pulse | [`deliverables/weekly-pulse.md`](deliverables/weekly-pulse.md) |
+| Notes entry | [`deliverables/notes-entry.json`](deliverables/notes-entry.json) and the screenshots below |
+| Email draft | [`deliverables/email-draft.txt`](deliverables/email-draft.txt) and the screenshots below |
+| Reviews CSV | [`data/reviews.csv`](data/reviews.csv) |
+| Source list | [Sources](#sources) |
+
+### Entry added to the Google Doc
+
+![Google Doc entry with the top themes and the start of the weekly pulse](deliverables/doc-1.png)
+![Google Doc entry with the user quotes, key observation, action ideas and fee issue](deliverables/doc-2.png)
+![Google Doc entry with the fee explanation bullets, source links and last checked date](deliverables/doc-3.png)
+
+### Gmail draft, not sent
+
+![Gmail draft with the subject and the top themes](deliverables/email-draft-1.png)
+![Gmail draft with the key observation and action ideas](deliverables/email-draft-2.png)
+![Gmail draft with the reusable support snippet and official sources](deliverables/email-draft-3.png)
+
 ## What it does
 
 1. **Finds themes:** Gemini proposes at most 5 themes, then labels every review. The app counts them, takes the top 3 and picks one real quote from each.
