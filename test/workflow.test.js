@@ -97,7 +97,7 @@ test("when Gemini is overloaded, it switches model and tries again", async () =>
   try {
     globalThis.fetch = reply(2);
     assert.deepEqual(await askGemini("", "", { fast: true, waits: [0, 0, 0] }), { a: 1 });
-    assert.deepEqual(models, ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.5-flash-lite"]);
+    assert.deepEqual(models, ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]);
     models.length = 0;
     globalThis.fetch = reply(9);
     await assert.rejects(askGemini("", "", { waits: [0, 0] }), BusyError);
