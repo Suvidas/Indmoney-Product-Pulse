@@ -83,6 +83,31 @@ const goodBullets = { bullets: ["INDmoney charges zero fees for withdrawals from
 const pulse = await writePulse(insights, async () => goodPulse);
 const explainer = await writeExplainer(insights.fee, async () => goodBullets);
 
+test("when Gemini is overloaded, it switches model and tries again", async () => {
+  const { askGemini, BusyError } = await import("../lib/gemini.js");
+  const realFetch = globalThis.fetch;
+  const realError = console.error;
+  process.env.GEMINI_API_KEY = "test";
+  console.error = () => {};
+  const models = [];
+  const reply = (failures) => async (url) => {
+    models.push(url.match(/gemini-[\w.-]+/)[0]);
+    return models.length <= failures ? { ok: false, status: 503 } : { ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"a":1}' }] } }] }) };
+  };
+  try {
+    globalThis.fetch = reply(2);
+    assert.deepEqual(await askGemini("", "", { fast: true, waits: [0, 0, 0] }), { a: 1 });
+    assert.deepEqual(models, ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.5-flash-lite"]);
+    models.length = 0;
+    globalThis.fetch = reply(9);
+    await assert.rejects(askGemini("", "", { waits: [0, 0] }), BusyError);
+  } finally {
+    globalThis.fetch = realFetch;
+    console.error = realError;
+    delete process.env.GEMINI_API_KEY;
+  }
+});
+
 test("the pulse is at most 250 words and has every part", () => {
   assert.ok(countWords(pulse.markdown) <= 250);
   for (const part of ["Top themes", "What users say", "Key observation", "Action ideas"]) assert.ok(pulse.markdown.includes(part));
