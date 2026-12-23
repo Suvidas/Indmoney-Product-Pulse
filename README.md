@@ -70,8 +70,9 @@ To use new reviews, choose **Use another CSV**. It needs the columns `date` (lik
 - The reviews are a sample of what the stores showed on 23 December 2026, not every review.
 - Very long Google Play reviews may be cut short, because the store shortens them.
 - The workflow can explain three fees: US stocks conversion and withdrawal, US stocks brokerage, and the charge for selling Indian stocks. Others need official text added to `data/fees.js`.
+- Gemini labels the reviews, so a few may be in the wrong theme. The app checks the counting and the quotes, not every label.
 - INDmoney's pages were read on 23 December 2026. Fees can change.
-- Gemini's free tier has a usage limit. If it is reached, the page keeps showing the last saved run.
+- Gemini's free tier has a usage limit and is sometimes overloaded. The app tries four free models, waiting between tries.
 
 ## Sources
 
