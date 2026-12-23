@@ -4,11 +4,11 @@ An AI workflow that turns public INDmoney app reviews into two things: a weekly 
 
 This is a student project for the NextLeap PM Fellowship, for the same product as [Money Sutra](https://github.com/Suvidas/Indmoney-mf-faq-Assistant). It is not affiliated with INDmoney.
 
-**Live prototype:** not deployed yet.
+**Live prototype:** https://indmoney-product-pulse.vercel.app
 
 ## What it does
 
-1. **Finds themes:** Gemini groups the reviews into at most 5 themes. The app counts them, takes the top 3 and picks one real quote from each.
+1. **Finds themes:** Gemini proposes at most 5 themes, then labels every review. The app counts them, takes the top 3 and picks one real quote from each.
 2. **Finds the fee:** it picks the fee that most reviews are confused about.
 3. **Writes the weekly pulse:** top themes, quotes, one key observation and 3 action ideas, in at most 250 words.
 4. **Writes the fee explanation:** up to 6 neutral bullets from INDmoney's own pages, with 2 official links and a "Last checked" date.
